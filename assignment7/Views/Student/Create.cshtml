@@ -1,0 +1,20 @@
+@model assignment7.Models.Student
+
+<h2>Add New Student</h2>
+
+<form asp-action="Create" method="post">
+    <div>
+        <label>Name:</label>
+        <input asp-for="Name" />
+    </div>
+    <div>
+        <label>Age:</label>
+        <input asp-for="Age" type="number" />
+    </div>
+    <div>
+        <label>Course:</label>
+        <input asp-for="Course" />
+    </div>
+    <button type="submit">Save</button>
+</form>
+

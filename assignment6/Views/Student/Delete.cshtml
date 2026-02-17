@@ -1,0 +1,9 @@
+@model assignment6.Models.Student
+
+<h2>Delete Student</h2>
+<p>Are you sure you want to delete @Model.Name?</p>
+
+<form asp-action="Delete" method="post">
+    <button type="submit">Yes, Delete</button>
+    <a asp-action="Index">Cancel</a>
+</form>

@@ -1,0 +1,23 @@
+@model List<assignment5.Models.Student>
+
+<h2>Students</h2>
+<a asp-action="Create">Add New Student</a>
+
+<table class="table">
+    <thead>
+        <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Course</th>
+    </tr>
+
+@foreach (var student in Model)
+{
+    <tr>
+        <td>@student.Id</td>
+        <td>@student.Name</td>
+        <td>@student.Course</td>
+    </tr>
+}
+</table>
+
